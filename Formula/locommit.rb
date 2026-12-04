@@ -1,19 +1,19 @@
 class Locommit < Formula
   desc "Local commit message generator powered by Qwen3-0.6B"
   homepage "https://locommit.com"
-  version "0.2.10"
+  version "0.2.11"
 
   on_macos do
     on_arm do
-      url "https://github.com/veekaybee/locommit-releases/releases/download/v0.2.10/locommit-darwin-arm64", using: :nounzip
-      sha256 "cfcefb72dc70d4f4491ea554705a09911bfbd8efee2a0d1957ff67f00efa9b03"
+      url "https://github.com/veekaybee/locommit-releases/releases/download/v0.2.11/locommit-darwin-arm64", using: :nounzip
+      sha256 "fa60b61cbe556e0b918edee9c3cccdd61065b6fd24980e809d4fb43f0faffc18"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/veekaybee/locommit-releases/releases/download/v0.2.10/locommit-linux-amd64", using: :nounzip
-      sha256 "29312857cbe3cebebd8b127a624146f242a3aae86dd5e8d6428da330f0145f67"
+      url "https://github.com/veekaybee/locommit-releases/releases/download/v0.2.11/locommit-linux-amd64", using: :nounzip
+      sha256 "6b46d6f1078efeab86d259f00d8c00fdb7e86773c3e0e47aa6a7c3e1ae74a455"
     end
   end
 
